@@ -28,16 +28,20 @@ Venho desenvolvendo projetos que envolvem interfaces web, regras de negócio, in
 
 ## Projetos em destaque
 
-### Learn-Play — Plataforma de cursos online
+### LearnPlay — Plataforma de cursos online
 
-Plataforma demonstrativa de cursos online com catálogo, busca, autenticação, perfis de aluno, professor e administrador, matrículas, aulas, acompanhamento de progresso e avaliações. O projeto também inclui painel administrativo, ambiente com Docker e uma camada de segurança com proteção CSRF, controle de acesso por perfil, limitação de requisições de autenticação, validação da API, cabeçalhos HTTP de segurança e auditorias automatizadas de dependências no GitHub Actions.
+Projeto acadêmico em que desenvolvi o fluxo do catálogo à conclusão do curso. O aluno pode buscar por curso ou aula, salvar favoritos, retomar de onde parou, acompanhar o progresso e fazer avaliações.
 
-**Tecnologias:** React, TypeScript, Python, Flask, SQLAlchemy, PostgreSQL, Docker e GitHub Actions.
+- **Estudo de Python** com aulas escritas, exercícios com feedback e arquivos do projeto de lista de tarefas para baixar.
+- **Certificado de conclusão** com opção de imprimir, salvar em PDF e compartilhar por um link verificável.
+- **Checkout simulado** com Pix por QR Code, crédito ou débito fictício e comprovante em PDF. A simulação libera o acesso ao curso pago.
 
-- [Ver repositório](https://github.com/saleslima567-dotcom/Learn-Play)
+**Tecnologias** · React, TypeScript, Python, Flask, SQLAlchemy, PostgreSQL, Docker e GitHub Actions. Demonstração hospedada no Render.
+
+- [Ver repositório e documentação](https://github.com/saleslima567-dotcom/Learn-Play)
 - [Acessar demonstração](https://learnplay-lzk9.onrender.com)
 
-*Observação: pagamentos e reprodução de vídeos são demonstrativos; não há cobrança real nem hospedagem de vídeos.*
+A demonstração usa pagamentos e reprodução de vídeo simulados.
 
 ### Inventário de Softwares de TI
 
