@@ -33,7 +33,7 @@ Venho desenvolvendo projetos que envolvem interfaces web, regras de negócio, in
 Projeto acadêmico em que desenvolvi o fluxo do catálogo à conclusão do curso. O aluno pode buscar por curso ou aula, salvar favoritos, retomar de onde parou, acompanhar o progresso e fazer avaliações.
 
 - **Estudo de Python** com aulas escritas, exercícios com feedback e arquivos do projeto de lista de tarefas para baixar.
-- **Certificado de conclusão** com opção de imprimir, salvar em PDF e compartilhar por um link verificável.
+- **Certificado de conclusão** com link verificável para compartilhar.
 - **Checkout simulado** com Pix por QR Code, crédito ou débito fictício e comprovante em PDF. A simulação libera o acesso ao curso pago.
 
 **Tecnologias** · React, TypeScript, Python, Flask, SQLAlchemy, PostgreSQL, Docker e GitHub Actions. Demonstração hospedada no Render.
