@@ -47,6 +47,8 @@ A demonstração usa pagamentos e reprodução de vídeo simulados.
 
 ### Inventory Guard
 
+**Em desenvolvimento, sem previsão de conclusão.**
+
 Sistema de estoque para praticar uma regra de negócio concreta. Quando dois pedidos disputam a última unidade, só um é aprovado. Reenviar o mesmo pedido evita uma segunda baixa de estoque. O painel permite cadastrar produtos, registrar pedidos e consultar o histórico.
 
 **Tecnologias** · TypeScript, Cloudflare Workers e D1 na versão publicada. Fastify e PostgreSQL na versão local.
