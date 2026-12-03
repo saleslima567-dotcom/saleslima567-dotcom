@@ -24,7 +24,7 @@
 
 Sou Paulo Kauã Sales, do Ceará, e atualmente curso **Análise e Desenvolvimento de Sistemas na Uninassau**. Tenho interesse em desenvolvimento web e gosto de transformar ideias em aplicações úteis, cuidando tanto da experiência de quem utiliza quanto da lógica por trás de cada funcionalidade.
 
-Venho desenvolvendo projetos que envolvem interfaces web, regras de negócio, integração entre frontend e backend, persistência de dados e publicação de aplicações. Meu objetivo é continuar aprendendo na prática e evoluir a cada projeto.
+Venho desenvolvendo projetos que envolvem interfaces web, regras de negócio, integração entre frontend e backend, persistência de dados e publicação de aplicações. Usei inteligência artificial como apoio na implementação dos bancos de dados dos meus projetos, enquanto praticava a integração com PostgreSQL e Cloudflare D1.
 
 ## Projetos em destaque
 
@@ -33,15 +33,25 @@ Venho desenvolvendo projetos que envolvem interfaces web, regras de negócio, in
 Projeto acadêmico em que desenvolvi o fluxo do catálogo à conclusão do curso. O aluno pode buscar por curso ou aula, salvar favoritos, retomar de onde parou, acompanhar o progresso e fazer avaliações.
 
 - **Estudo de Python** com aulas escritas, exercícios com feedback e arquivos do projeto de lista de tarefas para baixar.
-- **Certificado de conclusão** disponível para emissão após concluir todas as aulas, com link de verificação para compartilhar.
+- **Conta e acesso** com confirmação de e-mail no cadastro e recuperação de senha por link enviado via Brevo.
+- **Certificado de conclusão** com nome completo do aluno, carga horária, impressão ou salvamento em PDF e link de verificação opcional.
+- **Interface do aluno** com favoritos responsivos, acompanhamento de progresso e central de ajuda.
 - **Checkout simulado** com Pix por QR Code, crédito ou débito fictício e comprovante em PDF. A simulação libera o acesso ao curso pago.
 
-**Tecnologias** · React, TypeScript, Python, Flask, SQLAlchemy, PostgreSQL, Docker e GitHub Actions. Demonstração hospedada no Render.
+**Tecnologias** · React, TypeScript, Python, Flask, SQLAlchemy, PostgreSQL, Brevo, Docker e GitHub Actions. Demonstração hospedada no Render.
 
 - [Ver repositório e documentação](https://github.com/saleslima567-dotcom/Learn-Play)
 - [Acessar demonstração](https://learnplay-lzk9.onrender.com)
 
 A demonstração usa pagamentos e reprodução de vídeo simulados.
+
+### Inventory Guard
+
+Sistema de estoque para praticar uma regra de negócio concreta. Quando dois pedidos disputam a última unidade, só um é aprovado. Reenviar o mesmo pedido evita uma segunda baixa de estoque. O painel permite cadastrar produtos, registrar pedidos e consultar o histórico.
+
+**Tecnologias** · TypeScript, Cloudflare Workers e D1 na versão publicada. Fastify e PostgreSQL na versão local.
+
+- [Abrir tela de acesso do Inventory Guard](https://inventory-guard.lokokaua567.workers.dev/app). O painel exige uma chave.
 
 ### Inventário de Softwares de TI
 
@@ -60,7 +70,7 @@ A interface utiliza **HTML, CSS e JavaScript puro**; a API REST roda no **Cloudf
 
 Site desenvolvido para apresentar minha trajetória, tecnologias e projetos, com navegação responsiva e seções de apresentação e contato.
 
-**Tecnologias:** HTML5, CSS3 e JavaScript.
+**Tecnologias** · HTML, CSS e Cloudflare Workers.
 
 - [Ver portfólio online](https://portfolio-paulo-kaua.lokokaua567.workers.dev/#projetos)
 - [Ver repositório e arquivos-fonte](https://github.com/saleslima567-dotcom/portfolio-paulo-kaua)
