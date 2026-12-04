@@ -32,18 +32,18 @@ Venho desenvolvendo projetos que envolvem interfaces web, regras de negócio, in
 
 Projeto acadêmico em que desenvolvi o fluxo do catálogo à conclusão do curso. O aluno pode buscar por curso ou aula, salvar favoritos, retomar de onde parou, acompanhar o progresso e fazer avaliações.
 
-- **Estudo de Python** com aulas escritas, exercícios com feedback e arquivos do projeto de lista de tarefas para baixar.
+- **Sala de aula** com 13 aulas escritas em Python, Git e GitHub, design de interfaces e comunicação. Os oito módulos reúnem 24 questões com correção comentada e oito desafios práticos. As respostas de revisão são sincronizadas entre abas.
+- **Painel do professor** para escrever aulas e editar avaliações com controle de tentativas por versão.
 - **Conta e acesso** com confirmação de e-mail no cadastro e recuperação de senha por link enviado via Brevo.
 - **Certificado de conclusão** com nome completo do aluno, carga horária, impressão ou salvamento em PDF e link de verificação opcional.
 - **Interface do aluno** com favoritos responsivos, acompanhamento de progresso e central de ajuda.
-- **Checkout simulado** com Pix por QR Code, crédito ou débito fictício e comprovante em PDF. A simulação libera o acesso ao curso pago.
+- **Checkout simulado** com Pix por QR Code, cartão, CPF fictício opcional e comprovante em PDF.
 
 **Tecnologias** · React, TypeScript, Python, Flask, SQLAlchemy, PostgreSQL, Brevo, Docker e GitHub Actions. Demonstração hospedada no Render.
 
 - [Ver repositório e documentação](https://github.com/saleslima567-dotcom/Learn-Play)
 - [Acessar demonstração](https://learnplay-lzk9.onrender.com)
 
-A demonstração usa pagamentos e reprodução de vídeo simulados.
 
 ### Inventory Guard
 
