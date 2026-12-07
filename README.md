@@ -34,15 +34,15 @@ Projeto acadêmico em que desenvolvi o fluxo do catálogo à conclusão do curso
 
 - **Sala de aula** com 13 aulas escritas em Python, Git e GitHub, design de interfaces e comunicação. Os oito módulos reúnem 24 questões com correção comentada e oito desafios práticos. As respostas de revisão são sincronizadas entre abas.
 - **Painel do professor** para escrever aulas e editar avaliações com controle de tentativas por versão.
-- **Conta e acesso** com confirmação de e-mail no cadastro e recuperação de senha por link enviado via Brevo.
+- **Conta e acesso** com confirmação de e-mail no cadastro e recuperação de senha com código de uso único enviado pelo Brevo.
 - **Certificado de conclusão** com nome completo do aluno, carga horária, impressão ou salvamento em PDF e link de verificação opcional.
 - **Interface do aluno** com favoritos responsivos, acompanhamento de progresso e central de ajuda.
 - **Checkout simulado** com Pix por QR Code, cartão, CPF fictício opcional e comprovante em PDF.
 
-**Tecnologias** · React, TypeScript, Python, Flask, SQLAlchemy, PostgreSQL, Brevo, Docker e GitHub Actions. Demonstração hospedada no Render.
+**Tecnologias** · React, TypeScript, Cloudflare Workers, D1 e Brevo na versão pública. A implementação original usa Python, Flask, PostgreSQL e Docker.
 
 - [Ver repositório e documentação](https://github.com/saleslima567-dotcom/Learn-Play)
-- [Acessar demonstração](https://learnplay-lzk9.onrender.com)
+- [Acessar LearnPlay no Cloudflare](https://learnplay-original.saleslima567.workers.dev)
 
 
 ### Inventory Guard
